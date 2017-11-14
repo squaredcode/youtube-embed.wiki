@@ -4,4 +4,4 @@ In some cases activating these plugins will cause their settings screen to also 
 
 **By listing these plugins, we provide no guarantees that they work correctly and we certainly don't provide any support for them.**
 
-If you'd like your own plugin adding to this list then please [get in touch](https://artiss.blog/contact-me/ "Contact").
+If you'd like your own plugin adding to this list then please let me know.

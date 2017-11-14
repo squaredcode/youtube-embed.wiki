@@ -1,6 +1,6 @@
 How easy is it to use? The fine people at [Webucator](https://www.webucator.com "Webucator") have put together [an excellent video](https://www.youtube.com/watch?v=Wc7cvpQS-xQ) showing you how to get started with it.
 
-To add a video to a post or page simply use the shortcode `[[youtube]video[/youtube]]`, where `video` is the ID or URL of the YouTube video. Alternatively, you can add one (or more) widgets to your sidebar.
+To add a video to a post or page simply use the shortcode `[youtube]video[/youtube]`, where `video` is the ID or URL of the YouTube video. Alternatively, you can add one (or more) widgets to your sidebar.
 
 If you're not sure what the video ID is, please head to the FAQ section where it's explained in greater detail!
 

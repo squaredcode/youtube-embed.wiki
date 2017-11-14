@@ -14,7 +14,7 @@ The video ID is the list of letters and numbers after `v=`, in this case `L5Y4qz
 
 If you go into the Profile screen in Administration there is a "Window Mode" option. This defines how Flash output interacts with any other around it. "Window" is the default and gives good performance but may cause overlapping. If overlapping is causing an issue try "Opaque".
 
-## I'm getting an error saying that "an alternative plugin is using the [[youtube]] shortcode"
+## I'm getting an error saying that "an alternative plugin is using the [youtube] shortcode"
 
 As this suggests another plugin that you have installed is using the same shortcode as YouTube Embed. That means that use of the `youtube` shortcode won't work. You have 2 possible actions to take...
 

@@ -1,0 +1,3 @@
+Within the YouTube Embed settings screen there is an option to set a third party resizing script - either [iFrame Resizer](https://github.com/davidjbradshaw/iframe-resizer "iFrame Resizer") or [FitVids.js](https://github.com/davatron5000/FitVids.js "FitVids.js"). These work alongside the existing IFRAME but try and improve the output, particularly with regard to how the output is sized.
+
+There are no guarantees with these and no support of their specific functionality is provided. However, if the video output is wrong then it's worth trying these.
